@@ -1,0 +1,146 @@
+{
+  "run": "original-results/synchrotron-bondi/flow-beta100-t50",
+  "baseline": "external/kharma/runs/bondi128",
+  "grid": [
+    128,
+    128,
+    1
+  ],
+  "initial_beta_min": 99.9999999999999,
+  "final_beta_min": 16.809834373367366,
+  "initial_B_G_range": [
+    58.56193613660373,
+    75.51997006715509
+  ],
+  "final_B_G_range": [
+    72.24833420011073,
+    1543.644819425684
+  ],
+  "final_sigma_max": 0.013604596777492725,
+  "final_vs_initial_relative_L1": {
+    "rho": 0.002997407894856027,
+    "u": 0.006297030529594682,
+    "p": 0.006297030529594681,
+    "ur": 0.0015899279366532772
+  },
+  "final_vs_hydro_final_relative_L1": {
+    "rho": 0.0029161015850100885,
+    "u": 0.006025150889068241,
+    "p": 0.006025150889068242,
+    "ur": 0.001569132676160407
+  },
+  "final_mdot_range": [
+    0.9980835611996013,
+    1.0107411571806486
+  ],
+  "final_mdot_median": 0.9991526819897804,
+  "snapshots": [
+    {
+      "file": "bondi.out0.00000.phdf",
+      "t": 0.0,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 2.772955476348926e-14,
+      "beta_min": 99.9999999999999,
+      "sigma_max": 0.0004174590028636322,
+      "mdot_median": 1.0000725502218968
+    },
+    {
+      "file": "bondi.out0.00001.phdf",
+      "t": 5.0291600255792615,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 4.263256414560601e-13,
+      "beta_min": 95.47553272756218,
+      "sigma_max": 0.0004372302914146465,
+      "mdot_median": 1.000056005350276
+    },
+    {
+      "file": "bondi.out0.00002.phdf",
+      "t": 10.017224544390386,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 4.950484466803573e-13,
+      "beta_min": 91.2849698883054,
+      "sigma_max": 0.0005913263553054696,
+      "mdot_median": 1.0000143893171132
+    },
+    {
+      "file": "bondi.out0.00003.phdf",
+      "t": 15.00525869079763,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 5.644373857194296e-13,
+      "beta_min": 87.35760754106144,
+      "sigma_max": 0.001216993058172506,
+      "mdot_median": 0.9999522464122391
+    },
+    {
+      "file": "bondi.out0.00004.phdf",
+      "t": 20.028559184776935,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 7.946421298754558e-13,
+      "beta_min": 83.64623007704319,
+      "sigma_max": 0.0021146410833789873,
+      "mdot_median": 0.9998718838171343
+    },
+    {
+      "file": "bondi.out0.00005.phdf",
+      "t": 25.016287233358387,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 7.504552534953746e-13,
+      "beta_min": 70.11310983477615,
+      "sigma_max": 0.00328594645699639,
+      "mdot_median": 0.9997777591072519
+    },
+    {
+      "file": "bondi.out0.00006.phdf",
+      "t": 30.003727662168625,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 1.053490628066811e-12,
+      "beta_min": 48.49406898789237,
+      "sigma_max": 0.00474636731267308,
+      "mdot_median": 0.9996705764919921
+    },
+    {
+      "file": "bondi.out0.00007.phdf",
+      "t": 35.02616081384257,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 1.0179079801275748e-12,
+      "beta_min": 35.28156975693934,
+      "sigma_max": 0.006516121612261767,
+      "mdot_median": 0.9995523648049869
+    },
+    {
+      "file": "bondi.out0.00008.phdf",
+      "t": 40.01276656791913,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 9.459100169806334e-13,
+      "beta_min": 26.775169359678827,
+      "sigma_max": 0.008573745683941671,
+      "mdot_median": 0.9994281091886652
+    },
+    {
+      "file": "bondi.out0.00009.phdf",
+      "t": 45.034227712066965,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 1.0522693827397234e-12,
+      "beta_min": 20.925641073144583,
+      "sigma_max": 0.010950395005724912,
+      "mdot_median": 0.9992935939115029
+    },
+    {
+      "file": "bondi.out0.final.phdf",
+      "t": 50.0,
+      "pflag_nonzero": 0,
+      "divB_absolute_max": 1.0293987884324451e-12,
+      "beta_min": 16.809834373367366,
+      "sigma_max": 0.013604596777492725,
+      "mdot_median": 0.9991526819897804
+    }
+  ],
+  "input_sha256": {
+    "outputs/synchrotron-bondi/flow-beta100-t50/bondi.out0.00000.phdf": "e008efeee09bc4e65496fbe31dad35a20b584d4688b7f8acf25f1a79519c22b0",
+    "outputs/synchrotron-bondi/flow-beta100-t50/bondi.out0.final.phdf": "0be0ad8e0e70a411ab1e1cd4a034449d4919998dabf3f40604a6d870d8b628ac",
+    "external/kharma/runs/bondi128/bondi.out0.final.phdf": "3f0c8618056a3101840521a84dcfd3c7fe6d4f82662d6730d55e944cf4ebbe64"
+  },
+  "kharma_binary_sha256": "8956f856e3ef71b2e5c5e9428c41058c1abbc3bf3673b5f040ca096a8149c653",
+  "interpretation": "Initial analytic Bondi gas plus vertical field is not an exact steady MHD solution. Changes include physical response and numerical/boundary effects. t=50 is a finite-time pilot, not a demonstrated settled state.",
+  "norm_definition": "Cell-unweighted relative L1; plotted profiles are arithmetic angular means; mass flux uses metric angular integration; divB is native CT diagnostic in code units"
+}

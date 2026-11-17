@@ -1,0 +1,9 @@
+fit_bias 0
+bias 1
+Ns 2714
+seed 20261106
+MBH 10
+M_unit 3097205.5986458859
+TP_OVER_TE 1
+dump bondi-iharm.h5
+spectrum spectrum.h5

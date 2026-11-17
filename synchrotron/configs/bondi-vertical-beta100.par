@@ -1,0 +1,63 @@
+# Bondi gas plus initially vertical field, a=0; finite-time pilot, not equilibrium MHD.
+<parthenon/job>
+problem_id = bondi
+<parthenon/mesh>
+nx1 = 128
+nx2 = 128
+nx3 = 1
+<parthenon/meshblock>
+nx1 = 32
+nx2 = 32
+nx3 = 1
+<coordinates>
+base = spherical_ks
+transform = mks
+a = 0.0
+hslope = 0.3
+r_in = 3.0
+r_out = 30.0
+fmks_zero_point = 1.0
+<parthenon/time>
+tlim = 50.0
+<GRMHD>
+cfl = 0.9
+gamma = 1.666667
+reconstruction = weno5
+<bondi>
+mdot = 1.0
+rs = 8.0
+r_in_bondi = 2.0
+fill_interior = true
+bondi_clear_angle = 0.0
+ur_frac = 1.0
+uphi = 0.0
+diffinit = false
+set_inner_bound = false
+set_outer_bound = true
+<floors>
+disable_floors = true
+<inverter>
+backstop = false
+fix_average_neighbors = true
+<boundaries>
+check_inflow_outer_x1 = false
+<b_field>
+solver = face_ct
+type = vertical
+A0 = 1.0
+norm = true
+legacy_norm = false
+beta_min = 100.0
+<debug>
+verbose = 1
+flag_verbose = 2
+extra_checks = 1
+<parthenon/output0>
+file_type = hdf5
+write_xdmf = false
+dt = 5.0
+single_precision_output = false
+variables = prims, pflag, divB, cons.fB
+<parthenon/output1>
+file_type = hst
+dt = 0.1

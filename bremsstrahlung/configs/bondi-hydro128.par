@@ -1,0 +1,293 @@
+#------------------------- PAR_DUMP -------------------------
+<parthenon/job>
+problem_id                = bondi     
+run_only_analysis         = false     # Updated during run time
+output_params_and_exit    = false     # Default value added at run time
+output_params_block_regex = (.*)      # Default value added at run time
+check_orphans             = initially # Default value added at run time
+archive_parameters        = false     # Default value added at run time
+archive_timestamp         = false     # Default value added at run time
+print_parameters          = false     # Default value added at run time
+<parthenon/mesh>
+nx1                                         = 128                 # From command line
+nx2                                         = 128                 # From command line
+nx3                                         = 1                   # From command line
+nghost                                      = 4                   # Updated during run time
+refinement_in_one_min_nbufs                 = 64                  # Default value added at run time
+x1max                                       = 3.4011973816621555  # Default value added at run time
+x1min                                       = 1.0986122886681098  # Default value added at run time
+x2min                                       = 0                   # Default value added at run time
+x2max                                       = 1                   # Default value added at run time
+x3min                                       = 0                   # Default value added at run time
+x3max                                       = 6.2831853071795862  # Default value added at run time
+ix1_bc                                      = user                # Updated during run time
+ox1_bc                                      = user                # Updated during run time
+ix2_bc                                      = user                # Updated during run time
+ox2_bc                                      = user                # Updated during run time
+ix3_bc                                      = periodic            # Updated during run time
+ox3_bc                                      = periodic            # Updated during run time
+refinement                                  = none                # Default value added at run time
+multigrid                                   = false               # Default value added at run time
+task_collection_timeout_in_seconds          = 300                 # Default value added at run time
+do_coalesced_comms                          = false               # Default value added at run time
+minimum_number_of_teams_for_boundary_kernel = 1                   # Default value added at run time
+boundary_buffer_work_chunk_size             = 1                   # Default value added at run time
+num_threads                                 = 1                   # Default value added at run time
+base_block_coarsenings                      = 0                   # Default value added at run time
+comm_buffer_chunk_size                      = -1                  # Default value added at run time
+comm_buffer_reset_fraction                  = 0.80000000000000004 # Default value added at run time
+packs_per_rank                              = 1                   # Default value added at run time
+x1rat                                       = 1                   # Default value added at run time
+x2rat                                       = 1                   # Default value added at run time
+x3rat                                       = 1                   # Default value added at run time
+<parthenon/meshblock>
+nx1 = 32 # From command line
+nx2 = 32 # From command line
+nx3 = 1  # Updated during run time
+<coordinates>
+base                      = spherical_ks 
+transform                 = mks          
+a                         = 0.0          
+hslope                    = 0.3          
+r_in                      = 3.0          
+r_out                     = 30.0         
+fmks_zero_point           = 1.0          
+ext_g                     = false        # Default value added at run time
+spherical                 = true         # Updated during run time
+r_eh                      = 2            # Updated during run time
+domain_intersects_eh      = false        # Updated during run time
+connection_average_points = 1            # Default value added at run time
+correct_connections       = false        # Default value added at run time
+<parthenon/time>
+tlim                      = 50                       # From command line
+recv_bdry_buf_timeout_sec = -1                       # Default value added at run time
+dt_min                    = 1.0000000000000001e-05   # Default value added at run time
+max_dt_increase           = 2                        # Default value added at run time
+start_dt_light            = false                    # Default value added at run time
+use_dt_light              = false                    # Default value added at run time
+start_time                = 0                        # Default value added at run time
+dt                        = 1.7976931348623157e+308  # Default value added at run time
+dt_max                    = 1.7976931348623157e+308  # Default value added at run time
+dt_init                   = 1.7976931348623157e+308  # Default value added at run time
+dt_init_force             = false                    # Default value added at run time
+dt_force                  = -1.7976931348623157e+308 # Default value added at run time
+dt_floor                  = 2.2250738585072014e-308  # Default value added at run time
+dt_ceil                   = 1.7976931348623157e+308  # Default value added at run time
+dt_min_cycle_limit        = 10                       # Default value added at run time
+dt_max_cycle_limit        = 1                        # Default value added at run time
+dt_factor                 = 2                        # Default value added at run time
+ncycle                    = 0                        # Default value added at run time
+nlim                      = -1                       # Default value added at run time
+ncycle_out                = 1                        # Default value added at run time
+ncycle_out_mesh           = 0                        # Default value added at run time
+output_before_amr         = false                    # Default value added at run time
+comm_buffer_reset_cadence = -1                       # Default value added at run time
+integrator                = rk2                      # Default value added at run time
+perf_cycle_offset         = 0                        # Default value added at run time
+<GRMHD>
+cfl            = 0.9                  
+gamma          = 1.666667             
+reconstruction = weno5                
+implicit       = false                # Default value added at run time
+refine_tol     = 0.5                  # Default value added at run time
+derefine_tol   = 0.050000000000000003 # Default value added at run time
+sync_utop_seed = true                 # Default value added at run time
+<bondi>
+mdot              = 1.0   
+rs                = 8.0   
+r_in_bondi        = 2.    
+fill_interior     = true  
+bondi_clear_angle = 0.    
+ur_frac           = 1.    
+uphi              = 0.    
+diffinit          = false # Default value added at run time
+set_outer_bound   = true  # Default value added at run time
+set_inner_bound   = false # Default value added at run time
+<floors>
+disable_floors     = true                    
+urad_floor         = 9.9999999999999995e-21  # Default value added at run time
+rho_min_geom       = 9.9999999999999995e-07  # Default value added at run time
+u_min_geom         = 1e-08                   # Default value added at run time
+rho_min_const      = 9.9999999999999995e-21  # Default value added at run time
+u_min_const        = 9.9999999999999995e-21  # Default value added at run time
+use_r_char         = false                   # Default value added at run time
+r_char             = 10                      # Default value added at run time
+bsq_over_rho_max   = 1.7976931348623157e+308 # Default value added at run time
+bsq_over_u_max     = 1.7976931348623157e+308 # Default value added at run time
+u_over_rho_max     = 1.7976931348623157e+308 # Default value added at run time
+ktot_max           = 1.7976931348623157e+308 # Default value added at run time
+temp_adjust_u      = false                   # Default value added at run time
+adjust_k           = true                    # Default value added at run time
+gamma_max          = 1.7976931348623157e+308 # Default value added at run time
+floors_switch_r    = 50                      # Default value added at run time
+use_rho_to_slow    = false                   # Default value added at run time
+u_min_from_entropy = false                   # Default value added at run time
+frame              = normal                  # Default value added at run time
+enough_e           = true                    # Default value added at run time
+on                 = false                   # Default value added at run time
+disable_call       = true                    # Default value added at run time
+track_additions    = false                   # Default value added at run time
+<inverter>
+backstop              = false   
+fix_average_neighbors = true    
+type                  = kastaun # Default value added at run time
+err_tol               = 1e-14   # Default value added at run time
+iter_max              = 25      # Default value added at run time
+fix_atmosphere        = false   # Default value added at run time
+backstop_recover_vel  = true    # Default value added at run time
+backstop_recover_u    = false   # Default value added at run time
+backstop_iter_max     = 100     # Default value added at run time
+kill_on_pflags_pct    = 5       # Default value added at run time
+kill_on_any_max_iter  = false   # Default value added at run time
+<boundaries>
+check_inflow_outer_x1      = false      
+inner_x1                   = outflow    # Default value added at run time
+outer_x1                   = bondi      # Updated during run time
+inner_x2                   = reflecting # Default value added at run time
+outer_x2                   = reflecting # Default value added at run time
+inner_x3                   = periodic   # Default value added at run time
+outer_x3                   = periodic   # Default value added at run time
+check_inflow               = true       # Default value added at run time
+excise_polar_flux          = false      # Default value added at run time
+zero_polar_flux            = true       # Default value added at run time
+domain_bounds_on_conserved = false      # Default value added at run time
+fix_corner                 = false      # Default value added at run time
+fix_corner_inner           = false      # Default value added at run time
+fix_corner_outer           = false      # Default value added at run time
+check_inflow_inner_x1      = true       # Default value added at run time
+zero_flux_inner_x1         = false      # Default value added at run time
+excise_flux_inner_x1       = false      # Default value added at run time
+outflow_EMHD_inner_x1      = false      # Default value added at run time
+cancel_U3_inner_x1         = false      # Default value added at run time
+cancel_T3_inner_x1         = false      # Default value added at run time
+zero_flux_outer_x1         = false      # Default value added at run time
+excise_flux_outer_x1       = false      # Default value added at run time
+outflow_EMHD_outer_x1      = false      # Default value added at run time
+cancel_U3_outer_x1         = false      # Default value added at run time
+cancel_T3_outer_x1         = false      # Default value added at run time
+check_inflow_inner_x2      = false      # Default value added at run time
+zero_flux_inner_x2         = true       # Default value added at run time
+excise_flux_inner_x2       = false      # Default value added at run time
+outflow_EMHD_inner_x2      = false      # Default value added at run time
+cancel_U3_inner_x2         = false      # Default value added at run time
+cancel_T3_inner_x2         = false      # Default value added at run time
+check_inflow_outer_x2      = false      # Default value added at run time
+zero_flux_outer_x2         = true       # Default value added at run time
+excise_flux_outer_x2       = false      # Default value added at run time
+outflow_EMHD_outer_x2      = false      # Default value added at run time
+cancel_U3_outer_x2         = false      # Default value added at run time
+cancel_T3_outer_x2         = false      # Default value added at run time
+check_inflow_inner_x3      = false      # Default value added at run time
+zero_flux_inner_x3         = false      # Default value added at run time
+excise_flux_inner_x3       = false      # Default value added at run time
+outflow_EMHD_inner_x3      = false      # Default value added at run time
+cancel_U3_inner_x3         = false      # Default value added at run time
+cancel_T3_inner_x3         = false      # Default value added at run time
+check_inflow_outer_x3      = false      # Default value added at run time
+zero_flux_outer_x3         = false      # Default value added at run time
+excise_flux_outer_x3       = false      # Default value added at run time
+outflow_EMHD_outer_x3      = false      # Default value added at run time
+cancel_U3_outer_x3         = false      # Default value added at run time
+cancel_T3_outer_x3         = false      # Default value added at run time
+<b_field>
+solver          = none  # From command line
+initial_cleanup = false # Default value added at run time
+<debug>
+verbose      = 1 
+flag_verbose = 2 
+extra_checks = 1 
+<parthenon/output0>
+file_type               = hdf5         
+write_xdmf              = false        
+dt                      = 5.0          
+single_precision_output = true         
+variables               = prims, pflag 
+dn                      = -1           # Default value added at run time
+file_number_width       = 5            # Default value added at run time
+use_final_label         = true         # Default value added at run time
+include_in_final        = true         # Default value added at run time
+id                      = out0         # Default value added at run time
+ghost_zones             = false        # Default value added at run time
+analysis_output         = false        # Default value added at run time
+sparse_seed_nans        = false        # Default value added at run time
+meshdata_name           = base         # Default value added at run time
+hdf5_compression_level  = 5            # Default value added at run time
+data_format             = %12.5e       # Default value added at run time
+write_swarm_xdmf        = false        # Default value added at run time
+<parthenon/output1>
+file_type         = hst    
+dt                = 0.1    
+dn                = -1     # Default value added at run time
+file_number_width = 5      # Default value added at run time
+use_final_label   = true   # Default value added at run time
+include_in_final  = true   # Default value added at run time
+id                = out1   # Default value added at run time
+ghost_zones       = false  # Default value added at run time
+analysis_output   = false  # Default value added at run time
+data_format       = %12.5e # Default value added at run time
+<parthenon/sparse>
+enable_sparse     = true                   # Default value added at run time
+alloc_threshold   = 9.9999999999999998e-13 # Default value added at run time
+dealloc_threshold = 1e-14                  # Default value added at run time
+dealloc_count     = 5                      # Default value added at run time
+<driver>
+nghost   = 4      # Default value added at run time
+type     = kharma # Default value added at run time
+two_sync = true   # Default value added at run time
+<radM1>
+on = false # Default value added at run time
+<fluid>
+Ye = false # Default value added at run time
+<emhd>
+on          = false # Default value added at run time
+ideal_guess = false # Default value added at run time
+<b_cleanup>
+on = false # Updated during run time
+<eos>
+type    = IdealGas               # Default value added at run time
+Cv      = 1.4999992500003752     # Default value added at run time
+rho_min = 0                      # Default value added at run time
+sie_min = 0                      # Default value added at run time
+rho_max = 1e+18                  # Default value added at run time
+sie_max = 9.9999999999999997e+34 # Default value added at run time
+<entropy>
+on              = true  # Default value added at run time
+advect_entropy  = false # Default value added at run time
+init_to_default = true  # Default value added at run time
+<electrons>
+on = false # Default value added at run time
+<wind>
+on = false # Default value added at run time
+<units>
+on         = false # Default value added at run time
+scale_free = true  # Default value added at run time
+<reductions>
+jet_lum_r = 50 # Default value added at run time
+<flux>
+type                    = llf   # Default value added at run time
+reconstruction          = weno5 # Default value added at run time
+low_order_edges         = false # Default value added at run time
+low_order_poles         = false # Default value added at run time
+reconstruction_fallback = true  # Default value added at run time
+reconstruction_floors   = false # Default value added at run time
+<fofc>
+on = false # Default value added at run time
+<ismr>
+on = false # Default value added at run time
+<parthenon/loadbalancing>
+balancer  = default # Default value added at run time
+tolerance = 0.5     # Default value added at run time
+interval  = 10      # Default value added at run time
+<parthenon/swarm>
+ix1_bc = outflow  # Default value added at run time
+ox1_bc = outflow  # Default value added at run time
+ix2_bc = outflow  # Default value added at run time
+ox2_bc = outflow  # Default value added at run time
+ix3_bc = periodic # Default value added at run time
+ox3_bc = periodic # Default value added at run time
+<perturbation>
+u_jitter = 0 # Default value added at run time
+<blob>
+add_blob = false # Default value added at run time
+#------------------------- PAR_DUMP -------------------------
+<par_end>
